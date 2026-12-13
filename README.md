@@ -1,7 +1,7 @@
-# FurBLE - Furby Web Bluetooth Demo
+# Unicorn!
 Use Web Bluetooth to control your Furby Connect! Tested with Chrome for Android.
 
-## [Try it out](https://pagonis76.github.io/this-is-not-my-furble-this-is-for-testing-one-thing/furble.html)
+## [Try it out](https://mame26git.github.io/unicorn/furble.html)
 
 <img src="res/logo.png" width="450">
 
