@@ -3,7 +3,7 @@ Use Web Bluetooth to control your Furby Connect! Tested with Chrome for Android.
 
 ## [Try it out](https://pagonis76.github.io/this-is-not-my-furble-this-is-for-testing-one-thing/furble.html)
 
-<img src="images/furby1.jpg" width="500">
+<img src="res/logo.png" width="450">
 
 ### Working:
 - Connect to / disconnect from Furby
